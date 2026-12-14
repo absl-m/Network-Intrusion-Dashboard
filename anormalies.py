@@ -45,3 +45,4 @@ with open("output/data_anomalies.csv", "w", encoding="utf-8", newline="") as f:
     writer = csv.writer(f)
     writer.writerow(["source", "column", "error_type"])
     writer.writerows(anomalies)
+print((f"anormaly cells: {len(anomalies):,}"))
